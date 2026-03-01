@@ -1,11 +1,13 @@
 <div align="center">
 
-<img src="images/axinclaimsrules-banner.jpg" alt="AxinClaimsRules banner" width="900"/>
+<img src="portada.png" alt="AxinClaimsRules banner" width="900"/>
 
 # AxinClaimsRules
 
 **Reglas por claim para Vintage Story (server-first)**  
 Versión documentada: **v0.6.6.4** · Compatibilidad objetivo: **Vintage Story 1.21.6**
+<img width="1536" height="1024" alt="portada" src="https://github.com/user-attachments/assets/b0935cee-945f-4c63-907f-e3ab4a4e3ab3" />
+
 
 </div>
 
