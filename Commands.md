@@ -50,6 +50,8 @@ Relacionado con `Config.json`:
 
 ## `/ac list`
 
+> UI clicable: el listado muestra botones (Up/Down, Add to folder, Sacar) para ordenar y mover.
+
 Sintaxis:
 ```
 /ac list
@@ -66,6 +68,8 @@ Notas:
 ---
 
 ## `/ac flags`
+
+> UI clicable: muestra flags con opciones `true/false` clicables.
 
 Muestra flags efectivos del claim actual y permite togglear con links clicables.
 
