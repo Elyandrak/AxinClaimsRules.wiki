@@ -18,9 +18,8 @@ Ejecuta dentro de un claim:
 
 El mod mostrará cada flag con su valor y dos opciones **clicables** (`true` / `false`).  
 Al hacer click, ejecuta internamente el cambio equivalente a `/ac flag ...`.
-
 <div align="center">
-  <img src="<img width="2048" height="1365" alt="flags-clickable" src="https://github.com/user-attachments/assets/9a12aa8d-dff5-4a17-9132-8b26805d4cd5" />" alt="Flags clicables en chat" width="900" />
+<img width="1027" height="475" alt="Captura de pantalla 2026-03-01 184919" src="https://github.com/user-attachments/assets/425ca030-d088-41b0-8fda-6fe1fdcf89a5" />
 </div>
 
 ### Requisitos
