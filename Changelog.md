@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.6.6.4
+## v0.6.5
 
 - Purge de claims fantasma `custommessage-` (skip export + purge en reload/export).
 - `Config.json` en `ModConfig/AxinClaimsRules/`
