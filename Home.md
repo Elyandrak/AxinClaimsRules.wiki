@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/axinclaimsrules-banner.jpg" alt="AxinClaimsRules banner" width="900"/>
+<img src="<img width="1536" height="1024" alt="portada" src="https://github.com/user-attachments/assets/7e1559aa-8afa-4474-808f-7cd1eaf0213f" />" alt="AxinClaimsRules banner" width="900"/>
 
 # AxinClaimsRules
 
