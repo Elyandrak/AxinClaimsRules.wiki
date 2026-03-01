@@ -1,0 +1,17 @@
+# AxinClaimsRules
+
+* [[Home]]
+* [[Installation Guide]]
+* [[Commands]]
+  * [[Flags]]
+  * [[Folders & Ordering|Folders & Ordering]]
+  * [[Teleport]]
+* [[Configuration]]
+  * [[Default Configuration|Default Configuration]]
+  * [[Global Defaults|Global Defaults]]
+  * [[Alias Configuration|Alias Configuration]]
+  * [[Registry Format|Registry Format]]
+* [[Permissions]]
+* [[Addons & Extensions|Addons & Extensions]]
+* [[Troubleshooting]]
+* [[Changelog]]
