@@ -20,7 +20,7 @@ El mod mostrará cada flag con su valor y dos opciones **clicables** (`true` / `
 Al hacer click, ejecuta internamente el cambio equivalente a `/ac flag ...`.
 
 <div align="center">
-  <img src="images/flags-clickable.png" alt="Flags clicables en chat" width="900" />
+  <img src="<img width="2048" height="1365" alt="flags-clickable" src="https://github.com/user-attachments/assets/9a12aa8d-dff5-4a17-9132-8b26805d4cd5" />" alt="Flags clicables en chat" width="900" />
 </div>
 
 ### Requisitos
