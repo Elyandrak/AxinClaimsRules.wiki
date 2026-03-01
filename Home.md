@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/de2f864f-f868-4416-ab47-0745fb828d39" alt="AxinClaimsRules banner" width="650" />
+<img src="images/axinclaimsrules-banner.jpg" alt="AxinClaimsRules banner" width="900"/>
 
 # AxinClaimsRules
 
@@ -22,13 +22,13 @@ Versión documentada: **v0.6.5** · Compatibilidad objetivo: **Vintage Story 1.2
 - **Registra claims del mundo** en `ClaimsRegistry.json` (merge no destructivo).
 - **Aliases + carpetas + orden** para organizar tus zonas (incluye UI clicable en chat).
 - **Flags por claim** (UI clicable): `fireSpread.enabled`, `fireIgnition.enabled`, `allowTorches`, `allowFirepit`, `allowCharcoalPit`, `allowFirestarterOnBlocks`.
-- **Enforce real**: bloqueo de **propagación de fuego** dentro de claims cuando `fireSpread.enabled=false`.
+- **Enforce real implementado (v0.6.6.4)**: *bloqueo de propagación de fuego* dentro de claims cuando `fireSpread.enabled=false`.
 - **TP por claim**: guarda una posición por claim y te permite teletransportarte por alias.
 - **Purge opcional** de “claims fantasma” (CustomMessage) y manejo de claims de traders por configuración.
 
 > Nota importante  
-> Los flags de **FireIgnition** existen, se guardan y se muestran en UI.  
-> Si en tu build `v0.6.5` todavía no aplica gameplay para FireIgnition, quedarán como “UI/registry only”.
+> En v0.6.6.4, el patch de gameplay detectado en el código aplica **FireSpread**.  
+> Los flags de **FireIgnition** existen, se guardan y se muestran en UI, pero **no se encontró un patch de gameplay** que los aplique (podrían quedar para futuras versiones o addons).
 
 ---
 
