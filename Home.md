@@ -17,7 +17,7 @@ Versión documentada: **v0.6.5** · Compatibilidad objetivo: **Vintage Story 1.2
 
 ---
 
-## Qué hace este mod (según el código)
+## Qué hace este mod (Versión 0.6.5)
 
 - **Registra claims del mundo** en `ClaimsRegistry.json` (merge no destructivo).
 - **Aliases + carpetas + orden** para organizar tus zonas (incluye UI clicable en chat).
